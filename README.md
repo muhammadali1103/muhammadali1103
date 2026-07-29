@@ -21,8 +21,10 @@
 
 ## 🛠 Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,php,laravel,mysql,postgres,supabase,tailwind,bootstrap,git,github,vscode" />
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,php,laravel,mysql,postgres,supabase,tailwind,bootstrap,git,github,vscode" />
+  </a>
 </p>
 
 ---
@@ -52,12 +54,11 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=muhammadali1103&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadali1103&layout=compact&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=muhammadali1103&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=muhammadali1103&theme=tokyonight&hide_border=false" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=muhammadali1103&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
 ---
@@ -72,4 +73,3 @@
 <p align="center">
   <i>“Build useful software. Keep it simple. Ship fast.”</i>
 </p>
-```
