@@ -1,6 +1,3 @@
-Here is your updated, fully enhanced **GitHub Profile README.md** with your new AI & Full-Stack projects, expanded tech stack icons, and updated bio:
-
-```markdown
 <h1 align="center">Hi, I'm Muhammad Ali 👋</h1>
 <p align="center">
   Full-Stack & AI Engineer • React / Next.js • TypeScript • Node.js • Laravel • Supabase / MySQL • AI Automation
